@@ -49,11 +49,6 @@ const FR = {
   "exp.lallemand.date": "Avr. 2023 – Août 2023",
   "exp.lallemand.b1": "Création d'un pipeline pour l'équipe R&D afin d'analyser le comportement des ruminants : nettoyage, création d'indicateurs, modélisation et visualisation à chaque étape.",
   "exp.lallemand.b2": "Un poste a été créé à la suite de mon stage.",
-  "exp.cargill.date": "Juil. 2022 – Août 2022",
-  "exp.cargill.b1": "Optimisation d'un programme d'amélioration continue pour le département Export.",
-  "exp.daher.date": "Juil. 2020 – Août 2020",
-  "exp.daher.role": "Magasinier",
-  "exp.daher.b1": "Coordination de la livraison de pièces aéronautiques et application des procédures de gestion des risques pour certains produits chimiques.",
 
   "skills.title": "Compétences",
   "skills.eng": "Data engineering",
