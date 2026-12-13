@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vincent Réau · Data Engineer</title>
+  <meta name="description" content="Vincent Réau, Data Engineer specialised in DLT, dbt and Dagster. End-to-end data platforms that turn raw industrial data into decisions.">
+  <meta property="og:title" content="Vincent Réau · Data Engineer">
+  <meta property="og:description" content="End-to-end data platforms with DLT, dbt and Dagster.">
+  <meta property="og:image" content="assets/vincent.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a href="#top" class="logo">VR<span>.</span></a>
+    <nav>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#education" data-i18n="nav.education">Education</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false">FR</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="mono kicker" data-i18n="hero.kicker">Hi, I'm</p>
+        <h1>Vincent Réau</h1>
+        <h2 class="role">Data Engineer <span class="mono">· DLT / dbt / Dagster</span></h2>
+        <p class="lead" data-i18n="hero.lead">I build end-to-end data platforms that turn raw industrial data into decisions people can act on, from ingestion to dashboards used on the shop floor and in the boardroom.</p>
+        <p class="location">📍 <span data-i18n="hero.location">Paris, France · Liège, Belgium</span></p>
+        <div class="cta">
+          <a class="btn primary" href="#contact" data-i18n="hero.cta">Get in touch</a>
+          <a class="btn" href="https://www.linkedin.com/in/vincentreau" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/vincent-reau" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <picture>
+          <source srcset="assets/vincent.webp" type="image/webp">
+          <img src="assets/vincent.jpg" alt="Portrait of Vincent Réau" width="400" height="400">
+        </picture>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats">
+      <div class="stat"><span class="num">42</span><span data-i18n="stats.machines">machining centers' data owned as SPOC</span></div>
+      <div class="stat"><span class="num">−50%</span><span data-i18n="stats.corrections">manual data corrections</span></div>
+      <div class="stat"><span class="num">~100M</span><span data-i18n="stats.rows">rows of satellite data processed</span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <h3 class="section-title"><span class="mono">01.</span> <span data-i18n="about.title">About me</span></h3>
+      <div class="about-grid">
+        <div>
+          <p data-i18n="about.p1">I'm a data professional specialising in Data Engineering and Analytics. At Safran Blades, I designed, built and own the data infrastructure feeding the plant's Data Warehouse.</p>
+          <p data-i18n="about.p2">I care about solutions that are technically sound and genuinely adopted by the teams who need them, which means working closely with engineers, quality teams and management, not just writing pipelines.</p>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <h4 data-i18n="about.pillar1.title">Data platform &amp; engineering</h4>
+            <p data-i18n="about.pillar1.text">ELT pipelines with DLT, dbt and Dagster: incremental models, macros, orchestration, merge requests and peer review.</p>
+          </div>
+          <div class="pillar">
+            <h4 data-i18n="about.pillar2.title">Data quality &amp; ownership</h4>
+            <p data-i18n="about.pillar2.text">Defining and enforcing quality standards with methods engineers, including process capability statistics (Cp, Cpk, Pp, Ppk).</p>
+          </div>
+          <div class="pillar">
+            <h4 data-i18n="about.pillar3.title">Analytics &amp; dashboards</h4>
+            <p data-i18n="about.pillar3.text">Star-schema modelling, Superset and Grafana dashboards, and training teams to do self-service analytics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT -->
+    <section class="section">
+      <h3 class="section-title"><span class="mono">02.</span> <span data-i18n="project.title">Featured project</span></h3>
+      <article class="feature">
+        <div class="feature-head">
+          <h4>“Prise de Sang”</h4>
+          <span class="tag">Safran Blades</span>
+        </div>
+        <p data-i18n="project.text">A dashboard consolidating the blade data that Quality needs for client reporting. I modelled it as a star schema, built a mockup, prototyped it in Superset with synthetic data, then validated it against real data, which surfaced concrete quality issues. I presented it to the CEO and the board.</p>
+        <ol class="steps">
+          <li data-i18n="project.s1">Star schema</li>
+          <li data-i18n="project.s2">Mockup</li>
+          <li data-i18n="project.s3">Superset prototype</li>
+          <li data-i18n="project.s4">Real-data validation</li>
+          <li data-i18n="project.s5">Board presentation</li>
+        </ol>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <h3 class="section-title"><span class="mono">03.</span> <span data-i18n="exp.title">Experience</span></h3>
+      <ol class="timeline">
+        <li>
+          <div class="when mono" data-i18n="exp.safran.date">Jul 2025 – Present</div>
+          <div class="what">
+            <h4>Data Engineer <span class="at">@ Safran Blades</span></h4>
+            <p class="where">Liège, Belgium</p>
+            <ul>
+              <li data-i18n="exp.safran.b1">Designed and built an ELT pipeline (DLT, dbt, Dagster) feeding the plant's Data Warehouse. I own the full dbt layer (incremental models, macros, orchestration), deployed to production through merge requests and peer code review.</li>
+              <li data-i18n="exp.safran.b2">Single point of contact (SPOC) for data from the factory's 42 machining centers, working with methods engineers to define and enforce data quality standards on incoming sensor data.</li>
+              <li data-i18n="exp.safran.b3">Standardised data quality rules and validation checks for blade datasets, cutting manual data corrections by 50% and increasing confidence in client-facing reports.</li>
+            </ul>
+            <div class="chips"><span>DLT</span><span>dbt</span><span>Dagster</span><span>Superset</span><span>Grafana</span><span>SQL</span></div>
+          </div>
+        </li>
+        <li>
+          <div class="when mono" data-i18n="exp.titans.date">Jul 2025 – Present</div>
+          <div class="what">
+            <h4>Data Engineer <span class="at">@ Titans Collective</span></h4>
+            <p class="where">Paris, France</p>
+          </div>
+        </li>
+        <li>
+          <div class="when mono" data-i18n="exp.techni.date">Mar 2025 – May 2025</div>
+          <div class="what">
+            <h4>Data Engineer <span class="at">@ TechniScope</span></h4>
+            <ul>
+              <li data-i18n="exp.techni.b1">Identified qualified prospects among engineering, design and technical performance players in France, focusing on deliverability, data quality and the technical side of the service.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono" data-i18n="exp.ses.date">Feb 2024 – Aug 2024</div>
+          <div class="what">
+            <h4>Data Engineer <span class="at">@ SES Satellites</span></h4>
+            <p class="where">Betzdorf, Luxembourg</p>
+            <ul>
+              <li data-i18n="exp.ses.b1">Preprocessed satellite data to feed Power BI dashboards (~100 million rows).</li>
+              <li data-i18n="exp.ses.b2">Added feature selection to a machine learning model that classifies whether a spectrum has interference.</li>
+              <li data-i18n="exp.ses.b3">Developed a Python system that loads log files into SQLite to detect when a machine is down and for how long.</li>
+              <li data-i18n="exp.ses.b4">Simulated satellites with STK software.</li>
+            </ul>
+            <div class="chips"><span>Python</span><span>Power BI</span><span>SQLite</span><span>Machine Learning</span><span>STK</span></div>
+          </div>
+        </li>
+        <li>
+          <div class="when mono" data-i18n="exp.lallemand.date">Apr 2023 – Aug 2023</div>
+          <div class="what">
+            <h4>Data Engineer <span class="at">@ Lallemand</span></h4>
+            <p class="where">Toulouse, France</p>
+            <ul>
+              <li data-i18n="exp.lallemand.b1">Built a pipeline for the R&amp;D team to analyse ruminant behaviour: data cleaning, indicator creation, modelling and visualisation at each stage.</li>
+              <li data-i18n="exp.lallemand.b2">A permanent position was created after my internship.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono" data-i18n="exp.cargill.date">Jul 2022 – Aug 2022</div>
+          <div class="what">
+            <h4>Business Data Analyst <span class="at">@ Cargill</span></h4>
+            <p class="where">La Défense, Paris</p>
+            <ul>
+              <li data-i18n="exp.cargill.b1">Optimised a continuous improvement programme for the Export department.</li>
+            </ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono" data-i18n="exp.daher.date">Jul 2020 – Aug 2020</div>
+          <div class="what">
+            <h4><span data-i18n="exp.daher.role">Warehouse clerk</span> <span class="at">@ Daher</span></h4>
+            <p class="where">Bricy, France</p>
+            <ul>
+              <li data-i18n="exp.daher.b1">Coordinated the delivery of aircraft components and applied risk management procedures for specific chemical products.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <h3 class="section-title"><span class="mono">04.</span> <span data-i18n="skills.title">Skills</span></h3>
+      <div class="skill-grid">
+        <div class="skill-card">
+          <h4 data-i18n="skills.eng">Data engineering</h4>
+          <div class="chips"><span>DLT</span><span>dbt</span><span>Dagster</span><span>ETL / ELT</span><span>Data Warehousing</span><span>AWS</span></div>
+        </div>
+        <div class="skill-card">
+          <h4 data-i18n="skills.lang">Languages &amp; modelling</h4>
+          <div class="chips"><span>Python</span><span>SQL</span><span>Star Schema</span><span>Machine Learning</span></div>
+        </div>
+        <div class="skill-card">
+          <h4 data-i18n="skills.viz">Analytics &amp; BI</h4>
+          <div class="chips"><span>Superset</span><span>Grafana</span><span>Power BI</span></div>
+        </div>
+        <div class="skill-card">
+          <h4 data-i18n="skills.quality">Quality &amp; collaboration</h4>
+          <div class="chips"><span>Data Quality</span><span>Cp / Cpk / Pp / Ppk</span><span data-i18n="skills.stake">Stakeholder management</span><span>Git / Code review</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <h3 class="section-title"><span class="mono">05.</span> <span data-i18n="edu.title">Education &amp; certifications</span></h3>
+      <div class="edu-grid">
+        <div class="edu-card">
+          <h4>Polytech Lille</h4>
+          <p data-i18n="edu.degree">Engineering degree, Computer Science &amp; Statistics</p>
+          <p class="mono muted">2019 – 2024</p>
+        </div>
+        <div class="edu-card">
+          <h4 data-i18n="edu.certs">Certifications</h4>
+          <ul class="plain">
+            <li>Intermediate Machine Learning</li>
+            <li>Intro to Machine Learning</li>
+            <li>Les Entrep'</li>
+          </ul>
+        </div>
+        <div class="edu-card">
+          <h4 data-i18n="edu.languages">Languages</h4>
+          <ul class="plain">
+            <li><span data-i18n="edu.fr">French</span> <span class="muted" data-i18n="edu.native">· native</span></li>
+            <li><span data-i18n="edu.en">English</span> <span class="muted" data-i18n="edu.pro">· full professional</span></li>
+            <li><span data-i18n="edu.de">German</span> <span class="muted" data-i18n="edu.limited">· limited working</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <h3 class="section-title"><span class="mono">06.</span> <span data-i18n="contact.title">Contact</span></h3>
+      <p class="lead" data-i18n="contact.text">Open to discussing data engineering projects and opportunities. The fastest way to reach me is by email or LinkedIn.</p>
+      <div class="cta center">
+        <a class="btn primary" href="mailto:vincent.reau1@gmail.com">vincent.reau1@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/vincentreau" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/vincent-reau" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono">© <span id="year">2026</span> Vincent Réau</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
